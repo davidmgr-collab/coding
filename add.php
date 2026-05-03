@@ -18,7 +18,8 @@ include 'conn.php';
                  <input type="text" name="task" placeholder="task name" required><br><br>
                  <textarea name="description" placeholder="description"></textarea><br><br>
                 <input type="text" name="time" placeholder="day" required><br><br>
-                <input type="submit" name="submit" value="add">
+                <input type="submit" name="submit" value="add" class="btn-edit">
+                 <a href="index.php" class="btn">Cancel</a>
             </form>
             </div>
             </div>

@@ -2,7 +2,6 @@
 include 'conn.php';
 $query=mysqli_query($conn,"select * from store");
 ?>
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -18,6 +17,7 @@ $query=mysqli_query($conn,"select * from store");
             <a href="add.php">add task now</a>
             <table>
                 <tr>
+                    <th>No.</th>
                     <th>Name</th>
                      <th>Task</th>
                       <th>Description</th>
